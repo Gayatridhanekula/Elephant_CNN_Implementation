@@ -1,0 +1,1 @@
+Implementation of a Convolutional Neural Network (CNN) for African and Asian elephant image classification using Python and TensorFlow/Keras. Includes CNN model architecture, image training, model evaluation, and classification performance results.
